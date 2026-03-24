@@ -1,0 +1,1 @@
+Un sonido que solo existia en la teoria, no hay nada que nos de una onda pura, para eso necesitariamos una trnasmision perfecta, sin rebotes, sin perturbaciones, 

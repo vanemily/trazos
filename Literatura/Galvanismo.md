@@ -1,0 +1,2 @@
+- 1893 : George Forster fue electrizado
+- 1780 : Giovanni Aldini y Luigi Galvini : Descubrimiento de la "electricidad animal" : Teoría del Galvanismo

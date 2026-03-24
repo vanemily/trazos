@@ -1,0 +1,3 @@
+- No podías hablar del ego, del yo.
+- Cuando termina en aguda, se suma 1
+- Cuando es esdrujula le tienes que quitar

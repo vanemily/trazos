@@ -1,0 +1,1 @@
+Se utiliza para lanzar procesos puntuales de forma concurrente.
