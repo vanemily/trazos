@@ -13,4 +13,4 @@ En este código solo estamos mostrando el primer elemento de la lista
 
 El número de operaciones es 1, no importa que tan grande sea la lista, siempre será 1. No depende de la entrada
 
-The big O complexity es **constant**
+The big O complexity es **constante**

@@ -12,5 +12,5 @@ Podemos tener múltiples soluciones a un problema, pero <mark style="background:
 **Time complexity**:  La cantidad de tiempo que toma a un [[Algoritmo]] ejecutarse
 **[[Space complexity]]**: La cantidad de espacio extra que nuestro algoritmo requiere 
 
-¿Pero cómo podemos medir estos parametros, cómo sabremos que la solución A es más rápida que B, o que B requiere de menos espacio que A?
+¿Pero cómo podemos medir estos parámetros, cómo sabremos que la solución A es más rápida que B, o que B requiere de menos espacio que A?
 [[Big O notation]]
